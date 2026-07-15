@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Architecture</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:40px;
+            font-family:Arial, sans-serif;
+            background:#f4f7fb;
+            color:#333;
+            line-height:1.8;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            background:#ffffff;
+            padding:40px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+            color:#0d6efd;
+        }
+
+        h2{
+            color:#0d6efd;
+            margin-top:30px;
+        }
+
+        p{
+            text-align:justify;
+            font-size:17px;
+        }
+
+        ul{
+            font-size:17px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Project Architecture</h1>
+
+<p>
+Project architecture defines the structured design of components, their interactions,
+and technologies used to build and deliver the application. It serves as the
+foundation of the software system by organizing all modules in a logical manner,
+ensuring efficient communication between different components and enabling smooth
+application development, deployment, and maintenance. A well-designed architecture
+improves scalability, security, maintainability, performance, and code reusability.
+Let's dive deep into this project's architecture.
+</p>
+
+<h2>1. Presentation Layer (Frontend)</h2>
+
+<p>
+The presentation layer is responsible for providing the user interface through
+which users interact with the application. It displays information, accepts user
+input, validates data, and sends requests to the backend server.
+</p>
+
+<ul>
+    <li>HTML – Structure of web pages.</li>
+    <li>CSS – Styling and responsive design.</li>
+    <li>JavaScript – Interactive functionality.</li>
+    <li>Bootstrap – Responsive UI components.</li>
+</ul>
+
+<h2>2. Business Logic Layer (Backend)</h2>
+
+<p>
+The backend processes user requests, performs application logic, validates data,
+communicates with the database, and generates responses to the frontend.
+</p>
+
+<ul>
+    <li>Node.js</li>
+    <li>Express.js</li>
+    <li>REST APIs</li>
+    <li>Authentication and Authorization</li>
+</ul>
+
+<h2>3. Database Layer</h2>
+
+<p>
+The database layer stores, retrieves, updates, and manages application data
+efficiently while ensuring data consistency and security.
+</p>
+
+<ul>
+    <li>MongoDB</li>
+    <li>Mongoose ODM</li>
+    <li>Collections</li>
+    <li>CRUD Operations</li>
+</ul>
+
+<h2>4. API Communication</h2>
+
+<p>
+REST APIs enable secure communication between the frontend and backend using
+HTTP methods such as GET, POST, PUT, and DELETE.
+</p>
+
+<h2>5. Authentication & Security</h2>
+
+<ul>
+    <li>User Login</li>
+    <li>Password Encryption</li>
+    <li>JWT Authentication</li>
+    <li>Role-Based Access Control</li>
+</ul>
+
+<h2>6. Deployment Architecture</h2>
+
+<p>
+The completed application is deployed to a cloud server where frontend,
+backend, and database work together to provide services to end users.
+</p>
+
+<ul>
+    <li>Frontend Hosting</li>
+    <li>Backend Server</li>
+    <li>Cloud Database</li>
+    <li>Domain & SSL Certificate</li>
+</ul>
+
+<h2>7. Overall Architecture Flow</h2>
+
+<pre>
+User
+  │
+  ▼
+Frontend (HTML, CSS, JavaScript)
+  │
+  ▼
+REST API
+  │
+  ▼
+Backend (Node.js + Express)
+  │
+  ▼
+MongoDB Database
+  │
+  ▼
+Response Back to User
+</pre>
+
+<h2>Conclusion</h2>
+
+<p>
+The project architecture provides a structured approach for designing,
+developing, testing, deploying, and maintaining the application. By separating
+the frontend, backend, database, APIs, and security components into independent
+layers, the application becomes easier to manage, scalable for future
+enhancements, and capable of delivering a reliable user experience.
+</p>
+
+</div>
+
+</body>
+</html>
